@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T19:41:59.079Z",
+  "title": "Design System: Direct Aid Burundi",
+  "extensions": {
+    "colorMeta": {
+      "logo-green": {
+        "role": "primary",
+        "displayName": "Vert du logo",
+        "tonalRamp": [
+          "oklch(0.18 0.039512247989608965 163.76)",
+          "oklch(0.28 0.05681761416582424 163.76)",
+          "oklch(0.38 0.0685622267058183 163.76)",
+          "oklch(0.48 0.07359500002065847 163.76)",
+          "oklch(0.6 0.07013141961629155 163.76)",
+          "oklch(0.72 0.05681761416582424 163.76)",
+          "oklch(0.84 0.03552437427727846 163.76)",
+          "oklch(0.95 0.011535190177882034 163.76)"
+        ]
+      },
+      "logo-yellow": {
+        "role": "secondary",
+        "displayName": "Jaune du logo",
+        "tonalRamp": [
+          "oklch(0.18 0.07485205159496905 98.88)",
+          "oklch(0.28 0.10763535874146576 98.88)",
+          "oklch(0.38 0.12988436730300715 98.88)",
+          "oklch(0.48 0.13941845931233218 98.88)",
+          "oklch(0.6 0.13285704829873515 98.88)",
+          "oklch(0.72 0.10763535874146576 98.88)",
+          "oklch(0.84 0.06729741868853244 98.88)",
+          "oklch(0.95 0.021852278579028814 98.88)"
+        ]
+      },
+      "text-green": {
+        "role": "neutral",
+        "displayName": "text-green",
+        "tonalRamp": [
+          "oklch(0.18 0.02453517223356993 165.68)",
+          "oklch(0.28 0.03528095768749038 165.68)",
+          "oklch(0.38 0.04257378728202723 165.68)",
+          "oklch(0.48 0.045698893201705386 165.68)",
+          "oklch(0.6 0.043548179281598674 165.68)",
+          "oklch(0.72 0.03528095768749038 165.68)",
+          "oklch(0.84 0.022058897828644 165.68)",
+          "oklch(0.95 0.007162788557000065 165.68)"
+        ]
+      },
+      "home-background": {
+        "role": "neutral",
+        "displayName": "home-background",
+        "tonalRamp": [
+          "oklch(0.18 0.006792370802167565 86.83)",
+          "oklch(0.28 0.00976725757568283 86.83)",
+          "oklch(0.38 0.01178622048866125 86.83)",
+          "oklch(0.48 0.012651381654045675 86.83)",
+          "oklch(0.6 0.012055973303304188 86.83)",
+          "oklch(0.72 0.00976725757568283 86.83)",
+          "oklch(0.84 0.006106833573977239 86.83)",
+          "oklch(0.95 0.001982962067415173 86.83)"
+        ]
+      },
+      "page-background": {
+        "role": "neutral",
+        "displayName": "page-background",
+        "tonalRamp": [
+          "oklch(0.18 0.0030404816681649663 128.53)",
+          "oklch(0.28 0.0043721358082559544 128.53)",
+          "oklch(0.38 0.005275887959663368 128.53)",
+          "oklch(0.48 0.0056631616730654895 128.53)",
+          "oklch(0.6 0.005396637917483106 128.53)",
+          "oklch(0.72 0.0043721358082559544 128.53)",
+          "oklch(0.84 0.002733613354307285 128.53)",
+          "oklch(0.95 0.0008876370254577864 128.53)"
+        ]
+      },
+      "surface-white": {
+        "role": "neutral",
+        "displayName": "surface-white",
+        "tonalRamp": [
+          "oklch(0.18 1.9972525027622383e-8 89.88)",
+          "oklch(0.28 2.871998629982144e-8 89.88)",
+          "oklch(0.38 3.465661556871161e-8 89.88)",
+          "oklch(0.48 3.7200565763988514e-8 89.88)",
+          "oklch(0.6 3.544980619370051e-8 89.88)",
+          "oklch(0.72 2.871998629982144e-8 89.88)",
+          "oklch(0.84 1.7956747349079154e-8 89.88)",
+          "oklch(0.95 5.830771121570218e-9 89.88)"
+        ]
+      },
+      "muted-text": {
+        "role": "neutral",
+        "displayName": "muted-text",
+        "tonalRamp": [
+          "oklch(0.18 0.010648929241472772 158.68)",
+          "oklch(0.28 0.015312891159224355 158.68)",
+          "oklch(0.38 0.01847817671675075 158.68)",
+          "oklch(0.48 0.019834557323903237 158.68)",
+          "oklch(0.6 0.01890108923426291 158.68)",
+          "oklch(0.72 0.015312891159224355 158.68)",
+          "oklch(0.84 0.009574159084186231 158.68)",
+          "oklch(0.95 0.0031088442253020283 158.68)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "border",
+        "tonalRamp": [
+          "oklch(0.18 0.007614083217533733 138.71)",
+          "oklch(0.28 0.010948859264957013 138.71)",
+          "oklch(0.38 0.013212067808817188 138.71)",
+          "oklch(0.48 0.014181892528591514 138.71)",
+          "oklch(0.6 0.013514454182982721 138.71)",
+          "oklch(0.72 0.010948859264957013 138.71)",
+          "oklch(0.84 0.006845612582436361 138.71)",
+          "oklch(0.95 0.00222285246760876 138.71)"
+        ]
+      },
+      "footer-green": {
+        "role": "neutral",
+        "displayName": "footer-green",
+        "tonalRamp": [
+          "oklch(0.18 0.03012924392006863 169.45)",
+          "oklch(0.28 0.043325091414911594 169.45)",
+          "oklch(0.38 0.052280701737494 169.45)",
+          "oklch(0.48 0.05611833848337363 169.45)",
+          "oklch(0.6 0.05347725719467083 169.45)",
+          "oklch(0.72 0.043325091414911594 169.45)",
+          "oklch(0.84 0.027088373660476384 169.45)",
+          "oklch(0.95 0.00879591965066595 169.45)"
+        ]
+      },
+      "destructive": {
+        "role": "neutral",
+        "displayName": "destructive",
+        "tonalRamp": [
+          "oklch(0.18 0.08375838952137427 24.63)",
+          "oklch(0.28 0.12044244762352628 24.63)",
+          "oklch(0.38 0.1453387742552365 24.63)",
+          "oklch(0.48 0.15600728868114355 24.63)",
+          "oklch(0.6 0.14866516234290392 24.63)",
+          "oklch(0.72 0.12044244762352628 24.63)",
+          "oklch(0.84 0.07530486190008408 24.63)",
+          "oklch(0.95 0.024452391379408727 24.63)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Titres éditoriaux",
+        "purpose": "Couvertures publiques en Georgia."
+      },
+      "headline": {
+        "displayName": "Titres publics",
+        "purpose": "Hiérarchie des sections."
+      },
+      "body": {
+        "displayName": "Texte courant",
+        "purpose": "Lecture, formulaires et administration."
+      },
+      "label": {
+        "displayName": "Repères",
+        "purpose": "Libellés courts de section."
+      }
+    },
+    "shadows": [
+      {
+        "name": "action-rest",
+        "value": "0 5px 24px #104f3805",
+        "purpose": "Carte d’action au repos."
+      },
+      {
+        "name": "action-hover",
+        "value": "0 12px 30px #104f3812",
+        "purpose": "Survol de carte."
+      },
+      {
+        "name": "testimonial",
+        "value": "0 16px 42px #123e2b0d",
+        "purpose": "Carte de témoignage."
+      }
+    ],
+    "motion": [
+      {
+        "name": "carousel-interval",
+        "value": "6500ms",
+        "purpose": "Avance automatique des images, avec pause."
+      },
+      {
+        "name": "modal-enter",
+        "value": "320ms",
+        "purpose": "Ouverture de réalisation, avec réduction du mouvement."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "action-stack",
+        "value": "900px"
+      },
+      {
+        "name": "admin-menu",
+        "value": "850px"
+      },
+      {
+        "name": "admin-stats-mobile",
+        "value": "600px"
+      },
+      {
+        "name": "compact-phone",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Bouton principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale des formulaires publics et admin.",
+      "html": "<button class=\"ds-primary\">Continuer</button>",
+      "css": ".ds-primary{background:var(--primary, #104f38);color:var(--card, #fff);border:1px solid transparent;border-radius:var(--control-radius,999px);padding:10px 24px;font:650 13.6px 'Segoe UI',Arial,sans-serif;cursor:pointer;transition:filter .2s,transform .2s}.ds-primary:hover{filter:brightness(1.08)}.ds-primary:focus-visible{outline:3px solid var(--accent, #f5df69);outline-offset:3px}.ds-primary:active{transform:translateY(1px)}.ds-primary:disabled{opacity:.55;cursor:not-allowed}"
+    },
+    {
+      "name": "Appel au don",
+      "kind": "button",
+      "refersTo": "button-donate",
+      "description": "Accent jaune de l’en-tête.",
+      "html": "<a class=\"ds-donate\" href=\"#don\">Faire un don</a>",
+      "css": ".ds-donate{display:inline-flex;background:var(--accent, #f5df69);color:var(--foreground, #193a2d);border-radius:999px;padding:12px 23px;text-decoration:none;font:700 14px 'Segoe UI',Arial,sans-serif;transition:filter .2s,transform .2s}.ds-donate:hover{filter:brightness(1.04);transform:translateY(-1px)}.ds-donate:focus-visible{outline:3px solid var(--accent, #f5df69);outline-offset:3px}.ds-donate:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Champ arrondi",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label explicite et champ en pilule, y compris dans l’administration.",
+      "html": "<label class=\"ds-field\">Adresse e-mail<input class=\"ds-input\" type=\"email\" placeholder=\"vous@exemple.fr\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:var(--foreground, #193a2d);font:600 14px 'Segoe UI',Arial,sans-serif}.ds-input{background:var(--card, #fff);color:var(--foreground, #193a2d);border:1px solid var(--input,#c6d2c8);border-radius:var(--control-radius,999px);padding:12px 22px;font:400 16px 'Segoe UI',Arial,sans-serif;min-width:0;transition:border-color .2s}.ds-input:hover{border-color:var(--ring,#63826b)}.ds-input:focus-visible{outline:2px solid var(--ring,#63826b);outline-offset:2px}.ds-input:invalid:not(:placeholder-shown){border-color:var(--destructive,#ad3535)}"
+    },
+    {
+      "name": "Navigation publique",
+      "kind": "nav",
+      "description": "Liens clairs sur fond vert du logo.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigation\"><a href=\"#actions\">Actions</a><a href=\"#realisations\">Réalisations</a><a href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;gap:24px;padding:18px 24px;background:var(--primary, #104f38);border-radius:24px}.ds-nav a{color:var(--card, #fff);font:650 14px 'Segoe UI',Arial,sans-serif;text-decoration:none;border-radius:999px;padding:4px 8px;transition:color .2s}.ds-nav a:hover{color:var(--accent, #f5df69)}.ds-nav a:focus-visible{outline:3px solid var(--accent, #f5df69);outline-offset:3px}"
+    },
+    {
+      "name": "Titre de campagne",
+      "kind": "chip",
+      "refersTo": "campaign-title",
+      "description": "Titre central, avec le padding optique inférieur existant.",
+      "html": "<h2 class=\"ds-campaign-title\">Nos campagnes</h2>",
+      "css": ".ds-campaign-title{display:inline-block;margin:0;padding:10px 28px 16px;border-radius:999px;background:var(--primary, #104f38);color:var(--card, #fff);text-align:center;font:750 clamp(2rem,4vw,3.2rem)/1.2 'Segoe UI',Arial,sans-serif;letter-spacing:-.035em}"
+    },
+    {
+      "name": "Carte d’action",
+      "kind": "card",
+      "refersTo": "action-card",
+      "description": "Structure horizontale : photo ronde, contenu et lien circulaire. Le cercle du spécimen réserve la place de la photo.",
+      "html": "<a class=\"ds-action\" href=\"#puits\"><span class=\"ds-photo\" aria-label=\"Emplacement photo\"></span><span class=\"ds-copy\"><strong>Les puits d’eau</strong><span>Contribuez à un projet identifié.</span></span><span class=\"ds-arrow\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
+      "css": ".ds-action{display:flex;align-items:center;gap:20px;padding:18px;border:1px solid var(--border,#dce3da);border-radius:999px;background:var(--card, #fff);color:var(--foreground, #193a2d);text-decoration:none;box-shadow:0 5px 24px #104f3805;transition:transform .2s,box-shadow .2s}.ds-photo{width:120px;height:120px;flex-shrink:0;border-radius:50%;background:var(--secondary,#eef2e8)}.ds-copy{display:grid;gap:8px;flex:1;font:400 14px/1.65 'Segoe UI',Arial,sans-serif}.ds-copy strong{font:400 24px/1.15 var(--serif,Georgia,serif)}.ds-arrow{display:grid;place-items:center;width:44px;height:44px;flex-shrink:0;border-radius:50%;background:var(--primary, #104f38);color:var(--accent, #f5df69)}.ds-action:hover{transform:translateY(-4px);box-shadow:0 12px 30px #104f3812}.ds-action:hover .ds-arrow{background:var(--accent, #f5df69);color:var(--primary, #104f38)}.ds-action:focus-visible{outline:3px solid var(--accent, #f5df69);outline-offset:3px}@media(max-width:480px){.ds-photo{width:96px;height:96px}.ds-action{gap:12px}.ds-arrow{width:34px;height:34px}}@media(prefers-reduced-motion:reduce){.ds-action{transition:none}.ds-action:hover{transform:none}}"
+    },
+    {
+      "name": "Montants suggérés",
+      "kind": "custom",
+      "description": "Boutons circulaires avec sélection verte et jaune.",
+      "html": "<div class=\"ds-amounts\" role=\"group\" aria-label=\"Montant du don\"><button aria-pressed=\"true\">35 €</button><button aria-pressed=\"false\">50 €</button><button aria-pressed=\"false\">100 €</button><button aria-pressed=\"false\">250 €</button></div>",
+      "css": ".ds-amounts{display:flex;flex-wrap:wrap;gap:20px}.ds-amounts button{width:56px;height:56px;padding:0;border:1px solid var(--primary, #104f38);border-radius:50%;background:var(--card, #fff);color:var(--primary, #104f38);font:700 14px 'Segoe UI',Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s}.ds-amounts button[aria-pressed=true],.ds-amounts button:hover{background:var(--primary, #104f38);color:var(--accent, #f5df69)}.ds-amounts button:focus-visible{outline:3px solid var(--accent, #f5df69);outline-offset:3px}.ds-amounts button:active{transform:scale(.97)}@media(max-width:480px){.ds-amounts button{width:50px;height:50px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "L’identité Direct Aid existante",
+    "overview": "Cette référence décrit le site actuel ; elle ne propose pas de nouvelle direction artistique. Le responsable a confirmé le 1er décembre 2026 de garder le style et de fonder la paire de couleurs sur le logo Direct Aid. Les noms « vert du logo » et « jaune du logo » désignent les valeurs d’interface existantes, sans prétendre constituer une mesure colorimétrique du fichier du logo.\n\nLe public associe photographies, grands titres à empattements, fonds clairs et contrôles très arrondis. L’administration conserve les couleurs et les arrondis, avec une typographie sans empattements et une densité plus adaptée à la gestion. Les ombres existantes restent discrètes ; leur présence ne justifie pas d’en ajouter partout.",
+    "keyCharacteristics": [
+      "Couleurs rattachées au logo fourni par l’association.",
+      "Formes en pilule pour les contrôles et les choix.",
+      "Photographies au premier plan, contrastées par des voiles verts lorsqu’elles portent du texte.",
+      "Hiérarchie éditoriale dans le public, lisibilité fonctionnelle dans l’administration."
+    ],
+    "rules": [],
+    "dos": [
+      "**Do** conserver les couleurs de marque existantes rattachées au logo Direct Aid.",
+      "**Do** respecter les demandes d’arrondis dans le public, l’admin et les fenêtres superposées.",
+      "**Do** vérifier les styles calculés : les feuilles tardives remplacent plusieurs valeurs historiques.",
+      "**Do** conserver les distinctions public/admin, les labels, le focus et les états d’erreur.",
+      "**Do** vérifier téléphone, tablette, grand écran et arabe avant de valider une extension."
+    ],
+    "donts": [
+      "**Don't** remplacer le style ou la typographie sans demande explicite du responsable.",
+      "**Don't** transformer les ombres, tons dérivés ou dégradés existants en nouvelles couleurs de marque.",
+      "**Don't** arrondir un fond sans ajuster son viewport lorsque cela révèle des angles derrière une carte.",
+      "**Don't** modifier la logique de don pour faire correspondre un formulaire à une référence visuelle.",
+      "**Don't** utiliser une photographie ou un témoignage comme preuve au-delà de ce qui est confirmé dans PRODUCT.md."
+    ]
+  }
+}

@@ -32,7 +32,7 @@ const campaigns = [
   },
 ];
 
-export function CampaignHero({ locale, images }: { locale: 'fr' | 'en' | 'ar'; images: string[] }) {
+export function CampaignHero({ locale, images, loading = false }: { locale: 'fr' | 'en' | 'ar'; images: string[]; loading?: boolean }) {
   const [selected, setSelected] = useState(0);
   const [copyFocused, setCopyFocused] = useState(false);
 
@@ -61,6 +61,6 @@ export function CampaignHero({ locale, images }: { locale: 'fr' | 'en' | 'ar'; i
         </div>;
       })}
     </div>
-    <ActionCarousel locale={locale} images={images} immersive onSlideChange={setSelected} copyFocused={copyFocused} />
+    {loading ? <div className="action-carousel-wrap immersive-carousel-wrap" aria-hidden="true"/> : <ActionCarousel locale={locale} images={images} immersive onSlideChange={setSelected} copyFocused={copyFocused} />}
   </section>;
 }

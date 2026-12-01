@@ -19,7 +19,7 @@
 .water-button-green:hover{background:#186448}
 .water-hero-caption{position:absolute;inset:auto 5% 24px auto;color:#fff;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;border-inline-start:2px solid var(--yellow);padding-inline-start:13px}
 .water-intro{padding-block:105px 115px;text-align:center;scroll-margin-top:96px}
-.water-intro .eyebrow,.water-projects .eyebrow,.water-faq .eyebrow{color:#71805a}
+.water-intro .eyebrow,.water-projects .eyebrow,.water-faq .eyebrow{color:var(--section-label)}
 .water-intro h2,.water-section-heading h2,.water-faq h2{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.13;letter-spacing:-.045em}
 .water-intro h2 em,.water-section-heading h2 em{color:#6e875c}
 .water-intro-lead{max-width:730px;margin:26px auto 0;color:#5c6f61;font-size:1.08rem;line-height:1.85}

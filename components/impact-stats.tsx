@@ -25,7 +25,7 @@ function Counter({item,locale,index}:{item:ImpactStat;locale:Locale;index:number
  const Icon=[UsersRound,CalendarDays,Euro][index];
  const label=locale==='en'?item.labelEn:locale==='ar'?item.labelAr:item.label;
  const format=(n:number)=>new Intl.NumberFormat(locale).format(n)+item.suffix;
- return <div ref={ref} className="impact-item"><Icon aria-hidden="true"/><strong aria-label={item.value?format(item.value):'À renseigner'}><span aria-hidden="true">{item.value?format(number):'—'}</span></strong><p>{label}</p></div>;
+ return <div ref={ref} className="impact-item"><Icon aria-hidden="true"/><strong><span className="sr-only">{item.value?format(item.value):'—'}</span><span aria-hidden="true">{item.value?format(number):'—'}</span></strong><p>{label}</p></div>;
 }
 
 export function ImpactStats({items=[],locale}:{items?:ImpactStat[];locale:Locale}){

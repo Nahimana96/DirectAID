@@ -198,3 +198,16 @@
 .public-shell.is-home .impact-item strong {
   color: var(--green);
 }
+
+/* Compact mobile hero: headline and action remain over the photograph. */
+@media(max-width:700px){
+ .public-shell .home-hero.campaign-hero{display:flex;align-items:center;min-height:clamp(440px,66svh,560px);padding:72px 6% 120px}
+ .home-hero.campaign-hero .hero-copy{padding:0}
+ .home-hero.campaign-hero .action-slide{height:100%}
+ .home-hero.campaign-hero .action-slide>img{height:100%;object-fit:cover;object-position:center;transform:none!important}
+ .home-hero.campaign-hero .slide-shade{background:linear-gradient(90deg,#031f18a6,#06261c55),linear-gradient(0deg,#031f18e6,transparent 90%)}
+ .home-hero.campaign-hero .campaign-message>.eyebrow,.home-hero.campaign-hero .campaign-message>.lead,.home-hero.campaign-hero .hero-buttons>.text-link{display:none}
+ .home-hero.campaign-hero .campaign-copy h1{font-size:clamp(2.3rem,8vw,3rem);line-height:1.08}
+ .home-hero.campaign-hero .hero-buttons{margin-top:24px}
+ .home-hero.campaign-hero .hero-buttons .button{padding:12px 18px}
+}

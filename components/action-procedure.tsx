@@ -1,4 +1,5 @@
 "use client";
+import Image from 'next/image';
 
 import {useEffect, useMemo, useState} from 'react';
 import {ChevronLeft, ChevronRight, Pause, Play} from 'lucide-react';
@@ -81,7 +82,7 @@ export function ActionProcedure({locale, cause}: {locale: Locale; cause: 'colis'
   return <aside className={'qurban-procedure' + (aid ? ' aid-procedure' : '')} aria-label={aid ? t('Notre aide alimentaire et matérielle', 'Our food and material aid', 'مساعداتنا الغذائية والعينية') : t('Votre Qurban, étape par étape', 'Your Qurban, step by step', 'أضحيتكم خطوة بخطوة')}>
     <Carousel opts={options} setApi={setApi} className="qurban-carousel" aria-label={t('Notre procédure en trois images', 'Our process in three images', 'خطوات عملنا في ثلاث صور')}>
       <CarouselContent className="qurban-track">{steps.map((step, index) => <CarouselItem className={'qurban-slide qurban-slide-' + index} key={step.image} aria-hidden={index !== selected}>
-        <img src={step.image} alt={step[locale][2]} loading={index === 0 ? 'eager' : 'lazy'}/>
+        <Image src={step.image} alt={step[locale][2]} fill sizes="(max-width: 900px) 100vw, 50vw" loading={index === 0 ? 'eager' : 'lazy'}/>
       </CarouselItem>)}</CarouselContent>
     </Carousel>
     <div className="qurban-shade"/>
